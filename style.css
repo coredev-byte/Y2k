@@ -100,3 +100,9 @@ main:after{background:#b9d4f5;color:#10264e;border-color:#10264e}
 .previewBottom:after{color:#c9e3ff}
 .addPhoto:after{color:#c9e3ff;text-shadow:1px 1px #10264e}
 @media(max-width:480px){.wordmark{font-size:27px}.eyebrow{font-size:19px}}
+
+/* Remove scrapbook text tags; keep graphic stickers */
+.intro:after,.previewTop:after,.previewBottom:after,.addPhoto:after,.editor:before,main:after{content:none!important;display:none!important}
+main:before{content:"♥"!important}
+.previewCard:after{content:"✦"!important}
+.previewCard:before{content:""!important}
