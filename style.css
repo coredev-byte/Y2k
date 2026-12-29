@@ -54,3 +54,49 @@ main:after{content:"PIXEL CLUB";position:absolute;left:-28px;top:345px;padding:6
 .addPhoto:after{content:"✦";position:absolute;right:-9px;top:-11px;color:#ff73ac;font-size:16px;text-shadow:1px 1px white}
 .addPhoto{position:relative}
 @media(max-width:480px){main{padding-top:30px;width:calc(100% - 30px)}.intro{min-height:42px;align-items:center}.intro:after{font-size:7px;right:0;top:-12px;padding:5px 7px}.eyebrow{font-size:20px;max-width:65%}main:before{right:-10px;top:110px;font-size:25px}main:after{left:-7px;top:330px;font-size:7px}.previewCard:after{right:-8px;font-size:32px}.canvaswrap{min-height:280px}}
+
+/* Base visual: blue gothic scrapbook reference */
+:root{--ink:#101b38;--blue:#1d4fa7;--blue-dark:#102d67;--paper:#c4d9f8;--wash:#153b7c;--soft:#9bb9e9}
+html,body{background:#174482;color:#101b38}
+body:before{position:fixed;inset:0;opacity:.65;background:radial-gradient(#c3d7f6 1px,transparent 1px),linear-gradient(135deg,#9dbce9,#194783 42%,#0e2b5c 75%,#8aa8d7);background-size:5px 5px,cover}
+.topbar{background:#142b59;border-bottom:2px solid #9dbce9;box-shadow:0 4px 0 #081a3b}
+.wordmark{font-family:'Fredoka',sans-serif;font-size:clamp(30px,5vw,48px);font-weight:700;letter-spacing:-2px;text-shadow:3px 3px 0 #6fa7ee,-2px -2px 0 #a8d1ff}
+.wordmark:before{content:"";display:none}
+.topSave,.addPhoto,#emptyChoose,.exportButton{background:#8fb7f3;color:#102c60;border:2px solid #102c60;box-shadow:4px 4px 0 #0b1f45;border-radius:14px}
+main{background:transparent}
+.eyebrow{font-family:'Fredoka',sans-serif;font-size:clamp(20px,3vw,29px);font-weight:700;color:#0b2451;letter-spacing:0;text-shadow:1px 1px #9ec9ff}
+.intro:after{content:"GOOD THINGS TAKE TIME";font-family:Georgia,serif;font-size:clamp(10px,1.8vw,17px);font-weight:bold;letter-spacing:0;color:#121a2b;background:#c9c4bd;border:0;border-radius:0;padding:12px 14px;transform:rotate(-7deg);text-decoration:underline}
+.previewCard,.editor{background:#8fb2e9;border:3px solid #10264e;border-radius:18px;box-shadow:5px 6px 0 #0a1b3a}
+.previewCard:before{background:#c6d5ec;opacity:.8;border-radius:0;transform:rotate(-4deg)}
+.previewCard:after{color:#c7e1ff;text-shadow:2px 2px #10264e}
+.previewTop,.previewBottom{color:#183565}
+.canvaswrap{background-color:#91b5e9;background-image:linear-gradient(45deg,#7da4dd 25%,transparent 25%),linear-gradient(-45deg,#7da4dd 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#7da4dd 75%),linear-gradient(-45deg,transparent 75%,#7da4dd 75%);border-color:#10264e}
+.canvaswrap:after{background:#b9cce8;color:#10264e;border-color:#10264e}
+#empty b{color:#173565}
+#empty span{color:#284a7e}
+.emptyIcon{background:#b5d0f4;border-color:#183565;box-shadow:3px 3px 0 #183565}
+#emptyChoose{background:#8fb7f3}
+.editor{background:#183568;border-color:#8fb7f3;box-shadow:5px 6px 0 #081a3b}
+.editor:before{color:#c8e2ff;text-shadow:1px 1px #10264e}
+.toolTabs{background:#183568;border-color:#8fb7f3}
+.tab{color:#b6cff1}
+.tab.active{background:#8fb7f3;color:#102c60;border-color:#10264e;box-shadow:0 3px 0 #081a3b}
+.toolPanel{background:#183568;color:#d5e6ff}
+.panelTitle h2,.fieldName{color:#d5e6ff}
+.panelTitle p,.switchRow{color:#b7cdec}
+.textButton,.edge{background:#24477f;border-color:#668fc8;color:#d8e8ff}
+.edge.active{background:#8fb7f3;color:#102c60}
+.rangeLabel{color:#d5e6ff}
+.rangeLabel output{color:#9cc8ff}
+.rangeLabel input{accent-color:#8fb7f3}
+.presetGrid button{background:#24477f;border-color:#668fc8;color:#d5e6ff}
+.swatch{border-color:#8fb7f3}
+.exportButton{background:#8fb7f3;color:#102c60}
+.privacyNote{color:#c6d9f6}
+.privacyNote:before{content:"";display:none}
+main:before{content:"♥";color:#c9e3ff;text-shadow:2px 2px #10264e}
+main:after{background:#b9d4f5;color:#10264e;border-color:#10264e}
+.previewCard .previewTop:after{color:#c9e3ff;text-shadow:1px 1px #10264e}
+.previewBottom:after{color:#c9e3ff}
+.addPhoto:after{color:#c9e3ff;text-shadow:1px 1px #10264e}
+@media(max-width:480px){.wordmark{font-size:27px}.eyebrow{font-size:19px}}
