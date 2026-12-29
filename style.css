@@ -106,3 +106,66 @@ main:after{background:#b9d4f5;color:#10264e;border-color:#10264e}
 main:before{content:"♥"!important}
 .previewCard:after{content:"✦"!important}
 .previewCard:before{content:""!important}
+
+/* DARK EMO GOTH / MONSTER HIGH + FUGGLER inspired palette */
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Special+Elite&family=Nunito+Sans:wght@400;600;700;800;900&display=swap');
+:root{--ink:#050711;--muted:#9a9bb8;--blue:#657dff;--blue-dark:#2737a0;--line:#28315e;--paper:#0b0d1c;--wash:#03040a;--soft:#11152a;--acid:#ff4fd8}
+html,body{background:#03040a;color:#d9ddff}
+body:before{opacity:.95;background-image:radial-gradient(#283d85 .7px,transparent .7px),linear-gradient(145deg,#090b1b,#020309 60%,#10051b);background-size:5px 5px,cover}
+.topbar{background:#050611;color:#dce4ff;border-bottom:1px solid #5368d9;box-shadow:0 4px 0 #171a42}
+.iconButton{background:#11152a;border:1px solid #5666d2;color:#b8c7ff}
+.wordmark{font-family:'UnifrakturCook',cursive;font-size:clamp(30px,5vw,48px);color:#a9baff;letter-spacing:0;text-shadow:2px 2px #10112b,0 0 12px #5d6dff;transform:rotate(-2deg)}
+.wordmark:before{content:"✟";display:inline;color:#ff4fd8;font-size:.55em;margin-right:8px;text-shadow:0 0 9px #ff4fd8}
+.wordmark span{color:#ff75e6;font-family:'Special Elite',serif;letter-spacing:3px}
+.topSave{background:#667cff;color:#080914;border:1px solid #ff64dc;box-shadow:3px 3px 0 #ff4fd8;border-radius:12px}
+main{padding-top:40px}
+.intro:after{content:none!important;display:none!important}
+.eyebrow{font-family:'UnifrakturCook',cursive;font-size:clamp(22px,4vw,32px);color:#b4c2ff;letter-spacing:0;text-transform:none;text-shadow:0 0 9px #4b5be0}
+.intro h1{font-family:'UnifrakturCook',cursive;color:#aabaff;text-shadow:2px 2px #090b1b,0 0 12px #586bff}
+.intro h1 span{color:#ff65dc;text-shadow:2px 2px #101020,0 0 14px #ff31c9}
+.intro h1:after{background:#ff4fd8}
+.addPhoto{background:#101329;color:#d9ddff;border:1px solid #6a7aff;box-shadow:3px 4px 0 #ff4fd8;border-radius:13px}
+.addPhoto svg{stroke:#ff63db}
+.previewCard,.editor{background:#090b18;border:1px solid #5367da;border-radius:18px;box-shadow:0 8px 0 #16183a,0 0 24px #5268ff20}
+.previewCard:before{background:#ff4fd8;opacity:.7;border-radius:8px}
+.previewCard:after{content:"✦";color:#ff4fd8;text-shadow:0 0 12px #ff4fd8,2px 2px #111}
+.previewTop,.previewBottom{color:#8d9bd7}
+.previewTop span:first-child{color:#9fb0ff}
+.canvaswrap{background-color:#252946;background-image:linear-gradient(45deg,#1c2039 25%,transparent 25%),linear-gradient(-45deg,#1c2039 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#1c2039 75%),linear-gradient(-45deg,transparent 75%,#1c2039 75%);border-color:#5367da}
+.canvaswrap:after{background:#0c1022;color:#ff74df;border-color:#697cff}
+#empty b{font-family:'UnifrakturCook',cursive;font-size:24px;color:#b7c5ff;text-shadow:0 0 8px #4b5be0}
+#empty span{color:#9da5d3}
+.emptyIcon{background:#12172d;color:#a9baff;border-color:#ff4fd8;box-shadow:3px 3px 0 #566bff}
+#emptyChoose{background:#6278ff;color:#080914;border-color:#ff4fd8;box-shadow:3px 3px 0 #ff4fd8}
+.editor{background:#080a17;border-color:#5d70e8;box-shadow:0 8px 0 #171936,0 0 24px #5368ff1c}
+.editor:before{content:"✧";color:#ff4fd8;text-shadow:0 0 10px #ff4fd8;background:transparent;font-size:34px}
+.toolTabs{background:#0d1024;border-color:#39468e}
+.tab{color:#919edb}
+.tab.active{background:#6177ff;color:#050711;border-color:#ff4fd8;box-shadow:0 3px 0 #ff4fd8}
+.toolPanel{background:#090b18;color:#dce2ff}
+.panelTitle h2{font-family:'UnifrakturCook',cursive;font-size:25px;color:#b6c5ff}
+.panelTitle p{color:#8f9acb}
+.textButton,.edge{background:#11152b;border-color:#4b5bc0;color:#b5c3ff}
+.edge.active{background:#657dff;color:#050711;border-color:#ff4fd8;box-shadow:0 2px 0 #ff4fd8}
+.rangeLabel,.fieldName{color:#c4ceff}
+.rangeLabel output{color:#ff70df}
+.rangeLabel input{accent-color:#ff4fd8}
+.switch{background:#272d50;border:1px solid #657dff}
+.switchRow{color:#b7c1ed}
+.switchRow input:checked+.switch{background:#ff4fd8}
+.presetGrid button{background:#11152a;border-color:#4b5bc0;color:#c6d0ff}
+.swatch{border-color:#697cff}
+.swatch.soft{background:linear-gradient(135deg,#c6d0ff,#536bff)}
+.swatch.bold{background:linear-gradient(135deg,#050711,#ff4fd8)}
+.swatch.dream{background:linear-gradient(135deg,#5d6cff,#b64ad8)}
+.swatch.clean{background:linear-gradient(135deg,#e6e9ff,#394b8d)}
+.exportButton{background:#667cff;color:#050711;border-color:#ff4fd8;box-shadow:0 5px 0 #ff4fd8;border-radius:14px;font-weight:900}
+.exportButton:active{background:#ff4fd8}
+.privacyNote{color:#929bc5}
+.privacyNote:before{color:#ff4fd8}
+main:before{content:"♥";position:absolute;right:-24px;top:120px;color:#ff4fd8;font-size:34px;text-shadow:0 0 10px #ff4fd8,2px 2px #111;transform:rotate(15deg);z-index:3;pointer-events:none}
+main:after{content:"";position:absolute;left:-24px;top:320px;width:65px;height:95px;border:2px dashed #667cff;border-radius:45% 55% 50% 50%;transform:rotate(-18deg);opacity:.7;pointer-events:none}
+.previewCard .previewTop:after{content:"✟";position:absolute;right:16px;top:-23px;color:#ff4fd8;font-size:26px;text-shadow:0 0 9px #ff4fd8}
+.previewBottom:after{content:"✧";position:absolute;left:47%;top:4px;color:#697cff;font-size:24px;text-shadow:0 0 8px #697cff}
+.addPhoto:after{content:"✦";position:absolute;right:-8px;top:-12px;color:#ff4fd8;font-size:17px;text-shadow:0 0 8px #ff4fd8}
+@media(max-width:480px){.wordmark{font-size:27px}.eyebrow{font-size:21px}.intro:after{display:none}}
