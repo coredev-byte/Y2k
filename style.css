@@ -188,3 +188,12 @@ main{max-width:1000px}.intro:after{display:none}.eyebrow{font-family:'Unifraktur
 .rangeLabel,.fieldName{color:#dce2ff}.rangeLabel input{accent-color:#e34ab8}.switch{border-radius:20px;background:#202747}.switch:after{border-radius:50%}.switchRow input:checked+.switch{background:#e34ab8}
 .presetGrid button{background:#10132a;color:#dce2ff;border-color:#39458c;border-radius:12px}.swatch{border-radius:8px}.exportButton{border-radius:14px;box-shadow:0 0 0 3px #10132a,0 0 18px #3448a444;transform:none}.privacyNote{color:#8791cf}.privacyNote:before{content:'✦';color:#e34ab8}
 @media(max-width:480px){.wordmark{font-size:29px}.eyebrow{font-size:21px}}
+
+
+/* Uploaded artwork used directly as the Maya Photos backdrop */
+html,body{background:#030309!important}
+body:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:1;background:url("https://raw.githubusercontent.com/coredev-byte/Y2k/main/FB4EA6DE-D22C-421B-B204-804CEB2F0712.png") center center / cover no-repeat!important}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:rgba(3,3,9,.46)}
+.topbar{background:rgba(3,3,9,.88)!important;backdrop-filter:blur(10px)}
+.previewCard,.editor{background:rgba(8,9,20,.92)!important;backdrop-filter:blur(8px)}
+.toolPanel{background:rgba(8,9,20,.96)!important}
