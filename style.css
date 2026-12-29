@@ -235,3 +235,6 @@ main{background:transparent!important}
 .intro:before,main:before,.previewCard:before,.previewCard:after,
 .previewTop:after,.previewBottom:after,.addPhoto:after,.editor:before,
 .privacyNote:before{content:none!important;display:none!important}
+
+/* Decorative text-symbols removed; interface symbols are SVG icons. */
+.wordmark:before{content:none!important;display:none!important}
