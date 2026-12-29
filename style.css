@@ -238,3 +238,55 @@ main{background:transparent!important}
 
 /* Decorative text-symbols removed; interface symbols are SVG icons. */
 .wordmark:before{content:none!important;display:none!important}
+
+
+/* LIQUID GLASS — translucent, glossy controls */
+:root{--glass-edge:rgba(190,205,255,.42);--glass-hi:rgba(255,255,255,.24);--glass-shadow:rgba(0,0,0,.32)}
+:is(button,.iconButton,.topSave,.addPhoto,#emptyChoose,.tab,.textButton,.edge,.presetGrid button,.exportButton){
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  color:#f1f3ff!important;
+  border:1px solid var(--glass-edge)!important;
+  border-radius:16px!important;
+  background:
+    linear-gradient(145deg,rgba(255,255,255,.25),rgba(255,255,255,.045) 42%,rgba(94,115,255,.14)),
+    rgba(25,31,66,.38)!important;
+  -webkit-backdrop-filter:blur(22px) saturate(185%);
+  backdrop-filter:blur(22px) saturate(185%);
+  box-shadow:
+    inset 0 1px 1px rgba(255,255,255,.38),
+    inset 0 -1px 1px rgba(120,145,255,.16),
+    0 5px 18px rgba(0,0,0,.22),
+    0 1px 0 rgba(255,255,255,.12)!important;
+  text-shadow:0 1px 8px rgba(0,0,0,.32);
+  transition:transform .22s ease,box-shadow .22s ease,background .22s ease,border-color .22s ease;
+}
+:is(button,.iconButton,.topSave,.addPhoto,#emptyChoose,.tab,.textButton,.edge,.presetGrid button,.exportButton)::before{
+  content:"";
+  position:absolute;
+  inset:1px 1px 48%;
+  border-radius:inherit;
+  background:linear-gradient(180deg,rgba(255,255,255,.24),rgba(255,255,255,0));
+  pointer-events:none;
+  z-index:-1;
+}
+:is(button,.iconButton,.topSave,.addPhoto,#emptyChoose,.tab,.textButton,.edge,.presetGrid button,.exportButton):hover{
+  transform:translateY(-2px);
+  border-color:rgba(220,230,255,.72)!important;
+  box-shadow:inset 0 1px 1px rgba(255,255,255,.48),0 9px 24px rgba(65,85,190,.32),0 0 18px rgba(116,132,255,.18)!important;
+}
+:is(button,.iconButton,.topSave,.addPhoto,#emptyChoose,.tab,.textButton,.edge,.presetGrid button,.exportButton):active{
+  transform:translateY(1px) scale(.985);
+  box-shadow:inset 0 2px 7px rgba(0,0,0,.24),0 2px 8px rgba(0,0,0,.2)!important;
+}
+.tab.active,.edge.active{
+  background:linear-gradient(135deg,rgba(135,155,255,.52),rgba(65,79,180,.32))!important;
+  border-color:rgba(210,220,255,.78)!important;
+  box-shadow:inset 0 1px 1px rgba(255,255,255,.45),0 0 20px rgba(105,125,255,.28)!important;
+}
+button:focus-visible,.iconButton:focus-visible,.tab:focus-visible{
+  outline:2px solid #c6d2ff;
+  outline-offset:3px;
+}
+button:disabled{opacity:.48;filter:saturate(.5)}
