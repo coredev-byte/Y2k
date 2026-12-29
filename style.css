@@ -169,3 +169,22 @@ main:after{content:"";position:absolute;left:-24px;top:320px;width:65px;height:9
 .previewBottom:after{content:"✧";position:absolute;left:47%;top:4px;color:#697cff;font-size:24px;text-shadow:0 0 8px #697cff}
 .addPhoto:after{content:"✦";position:absolute;right:-8px;top:-12px;color:#ff4fd8;font-size:17px;text-shadow:0 0 8px #ff4fd8}
 @media(max-width:480px){.wordmark{font-size:27px}.eyebrow{font-size:21px}.intro:after{display:none}}
+
+/* Maya Photos — identidade emo goth baseada na arte enviada */
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Inter:wght@400;500;600;700;800;900&display=swap');
+:root{color-scheme:dark;--ink:#05050b;--muted:#8990c8;--blue:#596fe8;--blue-dark:#293b9b;--line:#20264c;--paper:#080914;--wash:#030309;--soft:#11142a;--acid:#8a9dff}
+html,body{background:#030309;color:#dce2ff;font-family:Inter,sans-serif}
+body:before{opacity:.3;background-image:linear-gradient(45deg,#151b3a 25%,transparent 25%,transparent 75%,#151b3a 75%),linear-gradient(45deg,#151b3a 25%,transparent 25%,transparent 75%,#151b3a 75%);background-size:26px 26px;background-position:0 0,13px 13px}
+.topbar{background:rgba(3,3,9,.96);border-bottom:1px solid #394a9f;box-shadow:0 4px 0 #11142a;color:#dce2ff}
+.wordmark{font-family:'UnifrakturMaguntia',cursive;font-size:36px;color:#7186ff;letter-spacing:0;text-shadow:0 0 16px #263b9b}
+.wordmark:before{content:'☠';color:#e34ab8;font-size:18px}.topSave,.addPhoto,.exportButton,#emptyChoose{background:#596fe8;color:#080914;border:1px solid #9baaff;border-radius:14px;box-shadow:0 0 0 3px #14183a,0 0 18px #3448a444;transform:none}
+main{max-width:1000px}.intro:after{display:none}.eyebrow{font-family:'UnifrakturMaguntia',cursive;text-transform:none;font-size:24px;letter-spacing:0;color:#8a9dff}
+.previewCard,.editor{background:#080914;border:1px solid #4b5ab5;border-radius:20px;box-shadow:0 0 0 5px #10132a,0 0 30px #2b3b8a33}
+.previewCard:before,.previewCard:after,.editor:before{display:none}.previewTop,.previewBottom{color:#8a9dff}.canvaswrap{border-color:#3a4b9f;background-color:#202747;background-image:linear-gradient(45deg,#11162b 25%,transparent 25%),linear-gradient(-45deg,#11162b 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#11162b 75%),linear-gradient(-45deg,transparent 75%,#11162b 75%);border-radius:14px;margin:0 10px}
+#empty b,.panelTitle h2{font-family:'UnifrakturMaguntia',cursive;font-size:26px;color:#aab6ff}#empty span,.panelTitle p{color:#9ba2d5}
+.emptyIcon{background:#596fe8;color:#080914;border:1px solid #aab6ff;border-radius:12px;box-shadow:0 0 18px #3448a444;transform:none}
+.toolTabs{background:#070811;border-color:#222958;border-radius:18px 18px 0 0}.tab{color:#8791cf;border-radius:12px}.tab.active{background:#596fe8;color:#080914;border-color:#aab6ff;box-shadow:0 0 14px #3448a444;transform:none}
+.toolPanel{background:#080914}.textButton,.edge{border-radius:10px;background:#10132a;color:#9baaff;border-color:#39458c}.edge.active{background:#596fe8;color:#05050b;box-shadow:0 0 12px #3448a444}
+.rangeLabel,.fieldName{color:#dce2ff}.rangeLabel input{accent-color:#e34ab8}.switch{border-radius:20px;background:#202747}.switch:after{border-radius:50%}.switchRow input:checked+.switch{background:#e34ab8}
+.presetGrid button{background:#10132a;color:#dce2ff;border-color:#39458c;border-radius:12px}.swatch{border-radius:8px}.exportButton{border-radius:14px;box-shadow:0 0 0 3px #10132a,0 0 18px #3448a444;transform:none}.privacyNote{color:#8791cf}.privacyNote:before{content:'✦';color:#e34ab8}
+@media(max-width:480px){.wordmark{font-size:29px}.eyebrow{font-size:21px}}
