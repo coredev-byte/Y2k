@@ -197,3 +197,41 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;back
 .topbar{background:rgba(3,3,9,.88)!important;backdrop-filter:blur(10px)}
 .previewCard,.editor{background:rgba(8,9,20,.92)!important;backdrop-filter:blur(8px)}
 .toolPanel{background:rgba(8,9,20,.96)!important}
+
+
+/* FINAL GLOBAL IDENTITY: use the lettering style from the reference throughout */
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap');
+html,body,body * , body *::before, body *::after{
+  font-family:'UnifrakturMaguntia',cursive!important;
+}
+html{
+  min-height:100%;
+  background:#030309 url("https://raw.githubusercontent.com/coredev-byte/Y2k/main/FB4EA6DE-D22C-421B-B204-804CEB2F0712.png") center center / cover fixed no-repeat!important;
+}
+body{
+  min-height:100vh;
+  background:transparent!important;
+}
+body:before{
+  content:none!important;
+  display:none!important;
+}
+body:after{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  background:rgba(3,3,9,.18);
+}
+main{background:transparent!important}
+.topbar{background:rgba(3,3,9,.62)!important;backdrop-filter:blur(5px)}
+.previewCard,.editor,.toolPanel,.toolTabs{
+  background:rgba(8,9,20,.60)!important;
+  backdrop-filter:blur(5px);
+}
+.previewCard,.editor{box-shadow:0 0 0 1px #7186ff88,0 10px 35px #02030a66}
+.canvaswrap{background:rgba(18,22,45,.48)!important}
+.intro:before,main:before,.previewCard:before,.previewCard:after,
+.previewTop:after,.previewBottom:after,.addPhoto:after,.editor:before,
+.privacyNote:before{content:none!important;display:none!important}
