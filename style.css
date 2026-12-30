@@ -306,3 +306,33 @@ html,body,body *,body *::before,body *::after{
   display:none!important;content:none!important
 }
 .previewCard .previewTop:after,.previewBottom:after{display:none!important;content:none!important}
+
+
+/* Clear two-tone blue: bright surfaces, deep navy panels */
+:root{--ink:#102a55;--blue:#3478e8;--blue-dark:#123c83;--line:#91b9ef;--paper:#eaf4ff;--wash:#c9e1ff;--soft:#dcecff;--acid:#8fcaff}
+html,body{background:#b9d8ff!important;color:#102a55!important}
+html{background-color:#b9d8ff!important}
+body:after{background:rgba(7,26,62,.08)!important}
+.topbar{background:rgba(13,40,88,.92)!important;border-color:#7eb8ff!important;box-shadow:0 4px 0 #78b9ff!important}
+.previewCard{background:rgba(220,238,255,.88)!important;border-color:#7cb2f1!important}
+.editor{background:rgba(10,31,69,.94)!important;border-color:#6b9de7!important}
+.toolTabs{background:rgba(17,48,99,.94)!important;border-color:#456fb2!important}
+.toolPanel{background:rgba(9,28,64,.96)!important;color:#e4f1ff!important}
+.panelTitle h2,.fieldName,.rangeLabel{color:#e4f1ff!important}
+.previewTop,.previewBottom{color:#1d477e!important}
+.canvaswrap{background-color:#9bcaff!important;border-color:#80b4ef!important}
+#empty span{color:#41699d!important}
+#empty b{color:#17447f!important}
+.emptyIcon{background:#a7d5ff!important;border-color:#477fbe!important}
+.rangeLabel output{color:#9dccff!important}
+.rangeLabel input{accent-color:#80bdff!important}
+.textButton,.edge,.presetGrid button{background:rgba(41,82,145,.45)!important;color:#e2efff!important;border-color:#76a6e1!important}
+.edge.active,.tab.active{background:linear-gradient(135deg,#9fd1ff,#4f8ee8)!important;color:#09224b!important;border-color:#d6ecff!important}
+.tab{color:#a9c9f2!important}
+.exportButton,.topSave,.addPhoto{background:linear-gradient(135deg,#7fc2ff,#377ce1)!important;color:#071d43!important;border-color:#d1eaff!important}
+.switch{background:#34558b!important}
+.switchRow input:checked+.switch{background:#4b95ef!important}
+.swatch.soft{background:linear-gradient(135deg,#e5f4ff,#8fcaff)!important}
+.swatch.bold{background:linear-gradient(135deg,#0a1d43,#4385e8)!important}
+.swatch.dream{background:linear-gradient(135deg,#8fcaff,#627ce8)!important}
+.swatch.clean{background:linear-gradient(135deg,#f0f8ff,#9ec5ed)!important}
