@@ -5,5 +5,28 @@
 <input id="file" type="file" accept="image/*" hidden><section class="editor"><nav class="toolTabs" aria-label="Ferramentas de edição"><button class="tab active" data-tab="mirror"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="1"/><rect x="14" y="4" width="7" height="16" rx="1"/></svg><span>Alongar</span></button><button class="tab" data-tab="texture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg><span>Textura</span></button><button class="tab" data-tab="presets"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.4 6.4"/></svg><span>Filtros</span></button></nav>
 <div id="mirrorPanel" class="toolPanel"><div class="panelTitle"><div><h2>Faixa esticada</h2></div><button id="reset" class="textButton">Zerar</button></div><label class="rangeLabel"><span>Largura da cópia</span><output id="strengthVal">33%</output><input id="strength" type="range" min="15" max="50" value="33"></label><div class="placement"><span class="fieldName">De que lado?</span><div><button type="button" class="edge active" data-edge="left">Esquerdo</button><button type="button" class="edge" data-edge="right">Direito</button></div></div><label class="switchRow"><input id="invert" type="checkbox"><span class="switch"></span><span>Virar a cópia</span></label><label class="switchRow"><input id="pixelate" type="checkbox"><span class="switch"></span><span>Pixelar a imagem esticada</span></label></div>
 <div id="texturePanel" class="toolPanel hidden"><div class="panelTitle"><div><h2>Textura</h2></div></div><label class="rangeLabel"><span>Granulado</span><output id="grainVal">12%</output><input id="grain" type="range" min="0" max="40" value="12"></label><label class="rangeLabel"><span>Brilho suave</span><output id="glowVal">8%</output><input id="glow" type="range" min="0" max="40" value="8"></label></div>
-<div id="presetsPanel" class="toolPanel hidden"><div class="panelTitle"><div><h2>Filtros</h2></div></div><div class="presetGrid"><button data-preset="soft"><span class="swatch soft"></span>Suave</button><button data-preset="bold"><span class="swatch bold"></span>Marcante</button><button data-preset="dream"><span class="swatch dream"></span>Sonhador</button><button data-preset="clean"><span class="swatch clean"></span>Natural</button></div></div></section>
+<div id="presetsPanel" class="toolPanel hidden"><div class="panelTitle"><div><h2>Filtros</h2></div></div><div class="presetGrid instagramFilters">
+<button class="filterOption active" data-preset="none"><span class="swatch filterThumb thumb-none"></span><span>Original</span></button>
+<button class="filterOption" data-preset="rio"><span class="swatch filterThumb thumb-rio"></span><span>Rio de Janeiro</span></button>
+<button class="filterOption" data-preset="clarendon"><span class="swatch filterThumb thumb-clarendon"></span><span>Clarendon</span></button>
+<button class="filterOption" data-preset="juno"><span class="swatch filterThumb thumb-juno"></span><span>Juno</span></button>
+<button class="filterOption" data-preset="gingham"><span class="swatch filterThumb thumb-gingham"></span><span>Gingham</span></button>
+<button class="filterOption" data-preset="lark"><span class="swatch filterThumb thumb-lark"></span><span>Lark</span></button>
+<button class="filterOption" data-preset="valencia"><span class="swatch filterThumb thumb-valencia"></span><span>Valencia</span></button>
+<button class="filterOption" data-preset="nashville"><span class="swatch filterThumb thumb-nashville"></span><span>Nashville</span></button>
+<button class="filterOption" data-preset="amaro"><span class="swatch filterThumb thumb-amaro"></span><span>Amaro</span></button>
+<button class="filterOption" data-preset="mayfair"><span class="swatch filterThumb thumb-mayfair"></span><span>Mayfair</span></button>
+<button class="filterOption" data-preset="sierra"><span class="swatch filterThumb thumb-sierra"></span><span>Sierra</span></button>
+<button class="filterOption" data-preset="xpro"><span class="swatch filterThumb thumb-xpro"></span><span>X-Pro II</span></button>
+<button class="filterOption" data-preset="paris"><span class="swatch filterThumb thumb-paris"></span><span>Paris</span></button>
+<button class="filterOption" data-preset="oslo"><span class="swatch filterThumb thumb-oslo"></span><span>Oslo</span></button>
+<button class="filterOption" data-preset="tokyo"><span class="swatch filterThumb thumb-tokyo"></span><span>Tokyo</span></button>
+<button class="filterOption" data-preset="melbourne"><span class="swatch filterThumb thumb-melbourne"></span><span>Melbourne</span></button>
+<button class="filterOption" data-preset="jakarta"><span class="swatch filterThumb thumb-jakarta"></span><span>Jakarta</span></button>
+<button class="filterOption" data-preset="mumbai"><span class="swatch filterThumb thumb-mumbai"></span><span>Mumbai</span></button>
+<button class="filterOption" data-preset="cairo"><span class="swatch filterThumb thumb-cairo"></span><span>Cairo</span></button>
+<button class="filterOption" data-preset="buenosaires"><span class="swatch filterThumb thumb-buenosaires"></span><span>Buenos Aires</span></button>
+<button class="filterOption" data-preset="vintage"><span class="swatch filterThumb thumb-vintage"></span><span>Vintage</span></button>
+<button class="filterOption" data-preset="bw"><span class="swatch filterThumb thumb-bw"></span><span>Preto e branco</span></button>
+</div></div></div></section>
 <button id="download" class="exportButton"><span>Salvar minha foto</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg></button></main><script src="app.js"></script></body></html>
